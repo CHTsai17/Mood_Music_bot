@@ -1,0 +1,10 @@
+torch
+pandas
+numpy
+streamlit
+google-genai
+python-dotenv
+requests
+beautifulsoup4
+yt-dlp
+plotly
